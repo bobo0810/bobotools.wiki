@@ -1,5 +1,8 @@
 Welcome to the botools wiki!
 
+- Pytorch操作
+  - 模型耗时统计
+
 - 图像操作
   - md5去重
   - 下载url图片
