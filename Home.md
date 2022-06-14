@@ -5,7 +5,7 @@ Welcome to the botools wiki!
 
 - 图像操作
   - md5去重
-  - 下载url图片
+  - 读取在线图片(url/base64/file)
   - 可视化bbox
   - 验证图像完整性
   - Tensor恢复为图片
